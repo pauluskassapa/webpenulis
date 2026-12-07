@@ -93,21 +93,31 @@ document.addEventListener('keydown', (event) => {
 
 const form = document.querySelector('#contact-form');
 const status = document.querySelector('#form-status');
-if (status && new URLSearchParams(window.location.search).get('pesan') === 'terkirim') {
-  status.textContent = 'Pesan berhasil dikirim. Terima kasih!';
-}
-form?.addEventListener('submit', () => {
-  let next = form.querySelector('input[name="_next"]');
-  if (!next) {
-    next = document.createElement('input');
-    next.type = 'hidden';
-    next.name = '_next';
-    form.append(next);
-  }
-  next.value = `${window.location.origin}/?pesan=terkirim#kontak`;
+form?.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (!form.reportValidity() || !status) return;
   const button = form.querySelector('button[type="submit"]');
-  if (button) {
-    button.disabled = true;
-    button.textContent = 'Mengirim...';
+  const originalButtonText = button?.textContent ?? 'Kirim';
+  if (button) button.disabled = true;
+  status.textContent = 'Mengirim...';
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { Accept: 'application/json' },
+    });
+    const result = await response.json();
+    if (!response.ok || result.success !== true) {
+      throw new Error(result.message || 'Pesan belum terkirim. Coba lagi atau gunakan tombol email di atas.');
+    }
+    status.textContent = 'Pesan terkirim. Terima kasih!';
+    form.reset();
+  } catch (error) {
+    status.textContent = error instanceof Error && error.message
+      ? error.message
+      : 'Pesan belum terkirim. Coba lagi atau gunakan tombol email di atas.';
+  } finally {
+    if (button) button.disabled = false;
+    if (button) button.textContent = originalButtonText;
   }
 });
