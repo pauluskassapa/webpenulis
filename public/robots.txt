@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://webpenulis-git-main-pauluskassapas-projects.vercel.app/sitemap.xml
