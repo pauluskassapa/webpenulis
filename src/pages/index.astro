@@ -1,0 +1,441 @@
+---
+import '../styles/global.css';
+
+const works = [
+  {
+    id: 'nun-mati',
+    title: 'Nun Mati',
+    type: 'Skrip Film',
+    genre: 'Horor',
+    cover: '/images/nun-mati.webp',
+    blurb: [
+      'Setelah Asni meninggal dunia, hidup Rosella selalu dalam kesepian. Setelah kepergian Asni, ibu baptisnya. Arwah seram Devi, mantan suster biara selalu menghantui Rosella.',
+      'Mau tidak mau Rosella harus menuruti nasehat Kevin, pacarnya. Rosella harus sementara waktu menenangkan hati dan pikirannya tinggal di biara. Tapi malahan membuat dirinya tercekam ketakutan.',
+    ],
+    url: 'https://www.kwikku.com/story/nun-mati-25019',
+  },
+  {
+    id: 'wajah-dua-rupa',
+    title: 'Wajah Dua Rupa',
+    type: 'Skrip Film',
+    genre: 'Drama',
+    cover: '/images/wajah-dua-rupa.webp',
+    blurb: [
+      'Toro, duda keren, aktor talent harus di tuntut untuk bersikap seperti ayah dan seorang ibu. Usaha jasa pengiriman paketnya sedang tidak bagus, hubungan asmaranya dengan Dona, pacarnya juga sedang tidak harmonis.',
+      'Arya dan Natalie, dua anak Toro selama ini tidak tahu bila Kanya, ibu mereka telah tiada meninggal karena kanker payudara. Yang mereka tahu, bila Kanaya masih ada. Tapi sebenarnya itu adalah Toro, berdandan mirip Kanaya, almarhumah istrinya.',
+    ],
+    url: 'https://www.kwikku.com/story/wajah-dua-rupa',
+  },
+  {
+    id: 'gondo-mayit',
+    title: 'Gondo Mayit',
+    type: 'Skrip Film',
+    genre: 'Horor',
+    cover: '/images/gondo-mayit.webp',
+    blurb: [
+      'Juned, mau tidak mau harus meneruskan usaha Madrun, ayahnya jualan sate di pangkalan. Padahal title Juned S1, mau tidak mau harus nurut apa kata Madrun.',
+      'Prihatin Juned dengan keadaan Niar, sakitnya makin parah. Pelik dan dilemma Juned juga di larang berpacaran dengan Niar oleh Madrun yang kekeh ingin menjodohkan dengan Hesti, anak Sirun juragan bajaj.',
+    ],
+    url: 'https://www.kwikku.com/story/gondo-mayit-25180',
+  },
+  {
+    id: 'lonceng-kematian',
+    title: 'Lonceng Kematian',
+    type: 'Skrip Film',
+    genre: 'Horor',
+    cover: '/images/lonceng-kematian.webp',
+    blurb: [
+      'Menyesal Satria tidak menemani Irma dan Pohan bermain di pasar malam, terlebih cemas Anisa menunggu suaminya itu yang tidak kunjung datang menjemput. Semakin merasa bersalah menyesalnya Satria tidak sengaja menabrak mati Anisa, Irma dan Pohan. Sampai Satria mencuri lonceng dari museum untuk membangkitkan mayat Anisa, Irma dan Pohan.',
+    ],
+    url: 'https://www.kwikku.com/story/lonceng-kematian-25224',
+  },
+  {
+    id: 'imam',
+    title: 'Imam',
+    type: 'Skrip Film',
+    genre: 'Horor',
+    cover: '/images/imam.webp',
+    blurb: [
+      'Setelah Raihan kembali dari pesantren, banyak kejadian aneh yang di alami Hanum, Suci, Satira dan Mina. Warga Dusun Sumur Batu selalu meminta bantuan pada Raihan, di kalah mereka sakit. Ada keanehan yang di lihat Hanum pada sikap Raihan. Terasa sulit dan mencekam bagi Hanum serta keluarganya untuk mengembalikan keanehan dan sikap yang terjadi pada Raihan.',
+    ],
+    url: 'https://www.kwikku.com/story/imam',
+  },
+  {
+    id: 'ngidam',
+    title: 'Ngidam',
+    type: 'Skrip Film',
+    genre: 'Horor',
+    cover: '/images/ngidam.webp',
+    blurb: [
+      'Rahmat selalu berpikir realistis, tidak mudah percaya pada Sandira, ibunya. Bila kehamilan Caca, menantunya akan selalu mengalami keguguran. Diam-diam Sandira mendatangi Karmijan, membantunya agar Caca, menantunya bisa benar-benar hami dan melahirkan seorang anak.',
+    ],
+    url: 'https://www.kwikku.com/story/ngidam',
+  },
+  {
+    id: 'pengantin-98',
+    title: 'Pengantin 98',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/pengantin-98.webp',
+    blurb: [
+      'Hati nuraninya terpanggil sebagai dokter, Rendra dan Puji terjebak dalam kerumunan masa pendemo. Mereka berdua tidak jadi pemberkatan di gereja, mereka berdua harus menolong banyak korban berjatuhan akibat kerusuhan. Kemarahan masa pendemo semakin gaduh, semakin tidak kondusif dan semakin menjadikan kota Jakarta mencekam. Sulit bagi pasangan pengantin, untuk mewujudkan impiannya segera pemberkatan di gereja, sampai harus menelan korban nyawa meregang, rekan sejawatnya.',
+    ],
+    url: 'https://www.kwikku.com/story/pengantin-98',
+  },
+  {
+    id: 'detik-terakhir',
+    title: 'Detik Terakhir',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/detik-terakhir.webp',
+    blurb: [
+      'Direktur rumah sakit ingin jadi anggota dewan senayan, sampai mentransfers sejumlah uang untuk membeli nomor urut caleg teratas. Sampai melakukan korupsi demi melenggangkan impiannya dan tentu kehidupan keluarganya selalu memamerkan harta {hedonist} Peraturan baru rumah sakit membuat pasien jadi tambah kesulitan untuk berbobat, tidak hanya itu saja, obat-obatan dan alat medis habis.',
+    ],
+    url: 'https://www.kwikku.com/story/detik-terakhir',
+  },
+  {
+    id: 'bengawan',
+    title: 'Bengawan',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/bengawan.webp',
+    blurb: [
+      'Kerusuhan Jakarta di jadikan momentum Dewi, Ketua Bem untuk membebaskan ayahnya tahanan mako brimob kelapa dua depok. Kerusuhan juga terjadi di kota solo, banyak warga non pribumi yang jadi korban. Hubungan cintanya dengan Asrul, Wakil Ketua Bem semakin terbentur restu karena sikap Dewi yang semakin tidak di sukai Firman, ayahnya Asrul.',
+    ],
+    url: 'https://www.kwikku.com/story/bengawan',
+  },
+  {
+    id: 'bioskop-bahagia',
+    title: 'Bioskop Bahagia',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/bioskop-bahagia.webp',
+    blurb: [
+      'Keputusan Asen tidak mungkin di batalkan Alung, anaknya agar tidak jadi meremajakan bioskop warisan dari Babah Hong. Tapi Asen sudah terlanjur mengajukan pinjaman pada bank. Terlebih Asen harus memecat Ocit, pegawai yang sudah lama bekerja sedari Babah Hong masih ada.',
+      'Krisis ekonomi makin mempersulit keadaan, sulitnya mencari uang, dan ancaman Ocit di berhentikan kerja dari bioskop tempatnya bekerja membuat Minul, istrinya bertambah bingung. Minul akan melahirkan anak keempat, belum bayar spp untuk anak-anaknya, belum beli seragam sekolah dan belum bayar uang wisuda untuk anak sulungnya. Jakarta di penuhi lautan masa pendemo, pinjaman Asen pada bank sudah terlanjur di setujui. Minul melahirkan dalam bioskop, yang terancam di bakar masa pendemo.',
+    ],
+    url: 'https://www.kwikku.com/story/bioskop-bahagia',
+  },
+  {
+    id: 'solo-balapan',
+    title: 'Solo Balapan',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/solo-balapan.webp',
+    blurb: [
+      'Lusy, gadis keturunan tionghoa harus menunda niatnya kuliah kedokteran di jakarta, karena terjadi demontrasi besar-besaran di kota solo, juga di kota jakarta dan kota besar lainnya. Banyak korban berjatuhan yang melukai hati perasaan setiap korban.',
+    ],
+    url: 'https://www.kwikku.com/story/solo-balapan',
+  },
+  {
+    id: 'bulan-bersedih-di-jakarta',
+    title: 'Bulan Bersedih Di Jakarta',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/bulan-bersedih-di-jakarta.webp',
+    blurb: [
+      'Anton, maling kambuhan dan saat ini mendekam dalam penjara menaruh harapan besar pada Bulan, pacarnya yang seorang dokter. Rasa ketidak percayaan Bulan, membuat Anton harus semakin bisa meyakinkan dirinya untuk merubah kebiasaan buruknya. Jakarta jadi lautan masa demontrasi, Bulan di berhentikan bekerja dari rumah sakit, namun jiwa baktinya selalu terpanggil untuk menolong.',
+    ],
+    url: 'https://www.kwikku.com/story/bulan-bersedih-di-jakarta-20230719183019',
+  },
+  {
+    id: 'ditunggu-tuhan',
+    title: 'Ditunggu Tuhan',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/ditunggu-tuhan.webp',
+    blurb: [
+      'Dua puluh dua tahun, Ernita tidak berjumpa Ibunya. Ernita ingin sekali mencari Ibunya di Jakarta yang sedang tidak baik-baik saja. Ernita justru terjerumus dan terjebak dalam warung remang-remang, sampai terjangkit aids.',
+    ],
+    url: 'https://www.kwikku.com/story/ditunggu-tuhan',
+  },
+  {
+    id: 'diatas-tanah-setan',
+    title: 'Diatas Tanah Setan',
+    type: 'Novel',
+    genre: 'Horor',
+    cover: '/images/diatas-tanah-setan.webp',
+    blurb: [
+      'Daus mulai merasakan keanehan dengan sikap ayah dan ibunya, wajahnya selalu pucat dan ketika siang hari hanya berada di dalam kamar. Ayah dan ibunya serta santriwati, mereka semuanya adalah arwah penasaran pesantren.',
+    ],
+    url: 'https://www.kwikku.com/story/diatas-tanah-setan',
+  },
+  {
+    id: 'menjual-terang-membeli-gelap',
+    title: 'Menjual Terang, Membeli Gelap',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/menjual-terang-membeli-gelap.webp',
+    blurb: [
+      'Rendra terlahir dwon syndrome, dan dua matanya tidak bisa melihat. Tidak membuatnya malu dan berpaku tangan berharap balas kasihan orang, walau banyak kekurangan. memiliki seorang istri yang sangat setia, dan sebagai cahaya terang dua matanya. Laya, istrinya sangat baik dan perhatian menemani dari susah sampai menjadikan suaminya memiliki pabrik kerupuk yang membuat kehidupannya lumayan berada.',
+    ],
+    url: 'https://www.kwikku.com/story/menjual-terang-membeli-gelap',
+  },
+  {
+    id: 'tangis-yang-tak-pernah-pergi',
+    title: 'Tangis Yang Tak Pernah Pergi',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/tangis-yang-tak-pernah-pergi.webp',
+    blurb: [
+      'Evan berusaha untuk membahagiakan ibunya, tapi di sisi lain ibunya selalu memanjakan anak-anak yang lainnya. Hingga pergolakan batin seorang ibu selalu melawan ingin mengusir kesedihannya tetapi tidak bisa ketika anak-anaknya selalu datang meminta, memohon bantuan dan tidak sering merong-rong padanya.',
+    ],
+    url: 'https://www.kwikku.com/story/tangis-yang-tak-pernah-pergi',
+  },
+  {
+    id: 'sisa-doa-di-saku-ayah',
+    title: 'Sisa Doa Di Saku Ayah',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/sisa-doa-di-saku-ayah.webp',
+    blurb: [
+      'Firman, anak sulung selalu membuat masalah sampai menjatuhkan tetesan air mata kesedihan ayah dan ibunya. Ia selalu membuat kecemasan dan gelisaan ayah, ibu serta kedua adiknya. Tak lagi sholat, tak lagi percaya dengan Sang Pencipta yang membuat ayah dan ibunya semakin bersedih.',
+    ],
+    url: 'https://www.kwikku.com/story/sisa-doa-di-saku-ayah',
+  },
+  {
+    id: 'tuhan-di-ujung-luka',
+    title: 'Tuhan Di Ujung Luka',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/tuhan-di-ujung-luka.webp',
+    blurb: [
+      'Natal berusaha untuk tetap menjalani hidupnya setelah ibunya tiada, cintanya seraya di pertaruhkan setelah kejujurannya pada Fitri, teman dekatnya merasa ragu untuk kembali merajut pertemannya. Fitri semakin dilemma, jika Natal yang di anggapnya baik dan perhatian padanya. Ternyata berbeda keyakinan, bingung dan pastinya harus bagaimana sedangkan cintanya sudah kadung merasuk kedalam hatinya.',
+    ],
+    url: 'https://www.kwikku.com/story/tuhan-di-ujung-luka',
+  },
+  {
+    id: 'mengetuk-pintu-langit-yang-terkunci',
+    title: 'Mengetuk Pintu Langit Yang Terkunci',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/mengetuk-pintu-langit-yang-terkunci.webp',
+    blurb: [
+      'Awalnya Karno, lelaki nelayan sangat rajin menjalankan ibadah lima waktunya. Entah kenapa ia tidak lagi ingin mengetuk pintu langit yang justru semakin membuat pintu langit terkunci.',
+      'Kedua anaknya justru yang membuatnya menjauh seraya tidak lagi percaya dengan Sang Ilahi. Satu anak gadisnya bekerja di warung remang-remang, dan satu anak lelakinya bekerja dengan jabatan mentereng di dirjen kelautan dan perikanan. Sayangnya anak lelakinya itu melakukan korupsi, hingga ia di pecat dan kekayaannya semuanya di jual untuk di kembalikan pada negara.',
+    ],
+    url: 'https://www.kwikku.com/story/mengetuk-pintu-langit-yang-terkunci',
+  },
+  {
+    id: 'lelah-sang-penjaga-surga',
+    title: 'Lelah Sang Penjaga Surga',
+    type: 'Novel',
+    genre: 'Drama',
+    cover: '/images/lelah-sang-penjaga-surga.webp',
+    blurb: [
+      'Sungguh memilukan hati seorang ibu, ia sejak lahir memang tak bisa melihat di tambah saat tumbuh remaja sering sakit demam tinggi berulang kali. Hingga menyebabkan tidak bisa bicara dan pendengarannya menjadi tuli, di tambah kehidupannya yang terasa sangat sulit.',
+    ],
+    url: 'https://www.kwikku.com/story/lelah-sang-penjaga-surga',
+  },
+];
+const genres = [...new Set(works.map((work) => work.genre))];
+const displayWorks = [...works].reverse();
+
+// Statistik yang ditampilkan Kwikku pada 7 Desember 2026.
+const workStats: Record<string, { likes: string; reads: string }> = {
+  'nun-mati': { likes: '0', reads: '754' },
+  'wajah-dua-rupa': { likes: '0', reads: '410' },
+  'gondo-mayit': { likes: '0', reads: '829' },
+  'lonceng-kematian': { likes: '0', reads: '865' },
+  imam: { likes: '0', reads: '571' },
+  ngidam: { likes: '0', reads: '63' },
+  'pengantin-98': { likes: '0', reads: '1.3k' },
+  'detik-terakhir': { likes: '0', reads: '1.3k' },
+  bengawan: { likes: '0', reads: '1.4k' },
+  'bioskop-bahagia': { likes: '0', reads: '1.3k' },
+  'solo-balapan': { likes: '4', reads: '1.4k' },
+  'bulan-bersedih-di-jakarta': { likes: '2', reads: '1.1k' },
+  'ditunggu-tuhan': { likes: '2', reads: '1.3k' },
+  'diatas-tanah-setan': { likes: '3', reads: '3.5k' },
+  'menjual-terang-membeli-gelap': { likes: '5', reads: '2.9k' },
+  'tangis-yang-tak-pernah-pergi': { likes: '1', reads: '4.2k' },
+  'sisa-doa-di-saku-ayah': { likes: '9', reads: '3.8k' },
+  'tuhan-di-ujung-luka': { likes: '3', reads: '3.7k' },
+  'mengetuk-pintu-langit-yang-terkunci': { likes: '13', reads: '2.9k' },
+  'lelah-sang-penjaga-surga': { likes: '24', reads: '4k' },
+};
+const countValue = (value: string) => value.endsWith('k') ? Number.parseFloat(value) * 1000 : Number(value);
+const maxLikes = Math.max(...Object.values(workStats).map((stats) => countValue(stats.likes)));
+const maxReads = Math.max(...Object.values(workStats).map((stats) => countValue(stats.reads)));
+const popularityScore = (id: string) => {
+  const stats = workStats[id];
+  return countValue(stats.likes) / maxLikes + countValue(stats.reads) / maxReads;
+};
+const topWorks = works
+  .filter((work) => workStats[work.id])
+  .sort((first, second) => popularityScore(second.id) - popularityScore(first.id))
+  .slice(0, 5);
+
+const awards = [
+  { name: 'Kompetisi 500jt batch #3', image: '/images/kompetisi-98.webp' },
+  { name: 'Falcon Script Hunt 2022', image: '/images/falcon-script-hunt.webp' },
+  { name: 'Kompetisi 500jt batch #2', image: '/images/kompetisi-500-juta.webp' },
+  { name: 'Followers Level 1', image: '/images/followers-level-1.webp' },
+  { name: 'Kompetisi Flash Fiction #1', image: '/images/flash-fiction.webp' },
+  { name: 'Kompetisi #StarScriptHunt', image: '/images/star-script-hunt.webp' },
+];
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f7f3" />
+    <meta name="description" content="Profil Herman Sim, penulis novel dan naskah film di Kwikku." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Herman Sim — Penulis Novel & Naskah Film</title>
+  </head>
+  <body>
+    <header class="site-header page-width">
+      <a class="site-name" href="#profil">Herman Sim<span>.</span></a>
+      <nav aria-label="Navigasi utama">
+        <a href="#profil">Profil</a>
+        <a href="#karya">Karya</a>
+        <a href="#penghargaan">Penghargaan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="profile page-width" id="profil" aria-labelledby="profile-title">
+        <div class="cover">
+          <img src="/images/kwikku-cover.webp" alt="Ilustrasi kuda-kuda yang berlari dari sampul profil Kwikku Herman Sim" fetchpriority="high" />
+        </div>
+        <div class="profile-content">
+          <div class="profile-topline">
+            <img class="avatar" src="/images/herman-avatar.webp" alt="Foto profil Kwikku Herman Sim" />
+            <div class="socials" aria-label="Media sosial dan email Herman Sim">
+              <a class="social-icon" href="https://www.instagram.com/hermansiem77?utm_source=ig_web_button_share_sheet&amp;knvt=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram hermansiem77" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.4" r="1.15" fill="currentColor"/></svg>
+              </a>
+              <div class="tiktok-wrap" data-tiktok-wrap>
+                <button class="social-icon" type="button" data-tiktok-toggle aria-expanded="false" aria-controls="tiktok-popover" aria-label="Lihat followers dan likes TikTok hermansimhoki" title="TikTok">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 2h-3.1v13.1a3.2 3.2 0 1 1-2.8-3.2V8.8a6.3 6.3 0 1 0 5.9 6.3V8.3a9.1 9.1 0 0 0 5 1.5V6.7A6 6 0 0 1 16.7 2Z"/></svg>
+                </button>
+                <div class="tiktok-popover" id="tiktok-popover" data-tiktok-popover hidden>
+                  <div class="tiktok-embed-shell">
+                    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@hermansimhoki" data-unique-id="hermansimhoki" data-embed-type="creator"><section><a href="https://www.tiktok.com/@hermansimhoki" target="_blank" rel="noopener noreferrer">@hermansimhoki</a></section></blockquote>
+                  </div>
+                  <a class="tiktok-direct" href="https://www.tiktok.com/@hermansimhoki?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer">Buka TikTok</a>
+                </div>
+              </div>
+              <a class="social-icon" href="mailto:tjuanfuhh77@yahoo.com" aria-label="Email tjuanfuhh77@yahoo.com" title="Email">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 6 8.5 7 8.5-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="profile-details">
+            <div>
+              <div class="profile-name-row">
+                <h1 id="profile-title">Herman Sim</h1>
+                <div class="profile-awards" id="penghargaan" aria-label="Penghargaan Kwikku Herman Sim">
+                  {awards.map((award) => (
+                    <button class="profile-award" type="button" aria-label={award.name}>
+                      <img src={award.image} alt="" loading="lazy" />
+                      <span class="profile-award-tooltip" aria-hidden="true">{award.name}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <p class="role">Penulis novel & naskah film</p>
+              <p class="bio">Menulis cerita dalam bentuk novel dan naskah film. Karya serta aktivitas menulisnya dapat ditemukan di Kwikku.</p>
+            </div>
+            <a class="kwikku-link" href="https://www.kwikku.com/hermansim" target="_blank" rel="noopener noreferrer">Lihat profil Kwikku</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="top-works page-width" aria-labelledby="top-works-title">
+        <div class="section-heading top-works-heading">
+          <h2 id="top-works-title">Karya Terpopuler</h2>
+          <span>Top 5 dari jumlah dibaca & disukai</span>
+        </div>
+        <div class="top-works-row" aria-label="Lima karya terpopuler Herman Sim">
+          {topWorks.map((work, index) => (
+            <article class="top-card work-card">
+              <button type="button" class="work-open" data-work-open={work.id} aria-label={`Lihat detail ${work.title}, peringkat ${index + 1}`}>
+                <span class="top-rank" aria-hidden="true">#{index + 1}</span>
+                <img src={work.cover} alt={`Sampul ${work.title}`} loading="lazy" />
+                <span class="top-card-title">{work.title}</span>
+                <span class="top-card-stats">{workStats[work.id].reads} dibaca <span aria-hidden="true">·</span> {workStats[work.id].likes} suka</span>
+              </button>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="works page-width" id="karya" aria-labelledby="works-title">
+        <div class="section-heading works-heading">
+          <h2 id="works-title">Karya</h2>
+          <div class="genre-filters" role="group" aria-label="Filter genre karya">
+            <button type="button" data-genre-filter="Semua" aria-pressed="true">Semua</button>
+            {genres.map((genre) => <button type="button" data-genre-filter={genre} aria-pressed="false">{genre}</button>)}
+          </div>
+        </div>
+        <div class="works-grid" aria-label="Daftar karya Herman Sim">
+          {displayWorks.map((work) => (
+            <article class="work-card" data-work-card data-genre={work.genre}>
+              <button type="button" class="work-open" data-work-open={work.id} aria-label={`Lihat detail ${work.title}`}>
+                <img src={work.cover} alt={`Sampul ${work.title}`} loading="lazy" />
+                <span class="work-type">{work.type} · {work.genre}</span>
+                <span class="work-title">{work.title}</span>
+                <span class="work-author">Herman Sim</span>
+              </button>
+            </article>
+          ))}
+        </div>
+        {works.map((work) => (
+          <dialog class="work-dialog" id={`work-${work.id}`} aria-labelledby={`work-title-${work.id}`}>
+            <button class="dialog-close" type="button" data-dialog-close aria-label="Tutup detail karya">×</button>
+            <div class="work-dialog-layout">
+              <div class="work-dialog-cover">
+                <img src={work.cover} alt={`Sampul ${work.title}`} />
+                {workStats[work.id] && (
+                  <div class="work-stats" title="Angka dari Kwikku, dicek 7 Desember 2026">
+                    <span><strong>{workStats[work.id].likes}</strong> Disukai</span>
+                    <span><strong>{workStats[work.id].reads}</strong> Dibaca</span>
+                  </div>
+                )}
+              </div>
+              <div class="work-dialog-content">
+                <p class="work-dialog-type">{work.type} · {work.genre}</p>
+                <h3 id={`work-title-${work.id}`}>{work.title}</h3>
+                <p class="work-dialog-author">Oleh Herman Sim</p>
+                <div class="work-blurb" role="group" aria-label={`Blurb: ${work.blurb.join(' ')}`}>
+                  {work.blurb.map((paragraph) => <p aria-hidden="true">{paragraph}</p>)}
+                </div>
+                <a class="work-read-link" href={work.url} target="_blank" rel="noopener noreferrer">Baca di Kwikku</a>
+              </div>
+            </div>
+          </dialog>
+        ))}
+      </section>
+
+      <section class="contact page-width" id="kontak" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <h2 id="contact-title">Kirim pesan</h2>
+          <p>Untuk pertanyaan atau kerja sama, tulis pesan di sini.</p>
+        </div>
+        <form id="contact-form" action="https://formsubmit.co/ajax/tjuanfuhh77@yahoo.com" method="POST">
+          <input type="hidden" name="_subject" value="Pesan baru dari website Herman Sim" />
+          <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="field-row">
+            <label>Nama<input name="name" type="text" autocomplete="name" required /></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+          </div>
+          <label>Pesan<textarea name="message" rows="5" required></textarea></label>
+          <button class="submit-button" type="submit">Kirim</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <span>Herman Sim</span>
+      <span>Penulis novel & naskah film</span>
+    </footer>
+
+    <script src="/js/site.js" defer></script>
+  </body>
+</html>
