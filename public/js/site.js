@@ -105,13 +105,17 @@ form?.addEventListener('submit', async (event) => {
       body: JSON.stringify(Object.fromEntries(new FormData(form))),
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     });
-    if (!response.ok) throw new Error('Pengiriman gagal');
     const result = await response.json();
-    if (result.success === false || result.success === 'false') throw new Error('Pengiriman gagal');
+    if (!response.ok || result.success === false || result.success === 'false') {
+      const reason = typeof result.message === 'string' ? result.message : '';
+      throw new Error(reason || 'Pengiriman gagal. Coba lagi atau gunakan tombol email di atas.');
+    }
     status.textContent = 'Pesan diterima. Terima kasih!';
     form.reset();
-  } catch {
-    status.textContent = 'Pesan belum terkirim. Silakan coba lagi atau gunakan tombol email di atas.';
+  } catch (error) {
+    status.textContent = error instanceof Error && error.message
+      ? error.message
+      : 'Pesan belum terkirim. Coba lagi atau gunakan tombol email di atas.';
   } finally {
     if (button) button.disabled = false;
   }
